@@ -1,0 +1,6 @@
+{
+  "name": "QUIZMASTER",
+  "description": "Think. Challenge. Conquer. A premium general knowledge trivia experience inspired by modern Android architecture and design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
